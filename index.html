@@ -80,7 +80,7 @@ body { font-family: 'DM Sans', sans-serif; background: var(--white); color: var(
   cursor: pointer; transition: all 0.2s;
   font-weight: 600; letter-spacing: 1px; text-transform: uppercase;
 }
-.lang-toggle button.active { background: var(--teal); color: var(--white); }
+.lang-toggle button.active { background: #098383; color: var(--white); }
 
 /* UTILITY */
 .container { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
@@ -717,6 +717,12 @@ footer, footer a, .footer-brand p { color: rgba(255,255,255,0.85) !important; }
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1MS6XLQWXH"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1MS6XLQWXH');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
 </head>
 
 <body>
@@ -1175,7 +1181,7 @@ footer, footer a, .footer-brand p { color: rgba(255,255,255,0.85) !important; }
         <form class="ad-form" id="ad-form" method="POST" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">
           <h3>Get Featured — Start Here</h3>
 
-          <!-- Honeypot field -->
+          
           <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="_subject" value="New lead — cabaretecondosforsale.com">
           <input type="hidden" name="_template" value="table">
@@ -1298,6 +1304,7 @@ footer, footer a, .footer-brand p { color: rgba(255,255,255,0.85) !important; }
       <a href="/sitemap.xml">Sitemap</a>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <script>
@@ -1327,7 +1334,7 @@ function renderFAQ(lang) {
   faqItems.forEach((d, i) => { d.querySelector('summary').innerHTML = set[i].q; d.querySelector('.fa p').innerHTML = set[i].a; });
 }
 
-// Form Submission: handled by the FormSubmit AJAX script at the end of the page.
+// Form Submission: handled by our lead server script at the end of the page.
 document.getElementById('ad-form').addEventListener('fs:sent', showSuccess);
 function showSuccess() {
   document.getElementById('ad-form').style.display = 'none';
@@ -1349,7 +1356,7 @@ document.querySelectorAll('.nb-card, .info-card, .type-card, .step, .res-card').
 </script>
 
 <script>
-/* Lead form + email plumbing: address assembled at runtime, posts to FormSubmit via AJAX */
+/* Lead form + email plumbing: address assembled at runtime, posts to our lead server */
 (function(){
   var T0 = Date.now();
   function addr(el){ return atob(el.getAttribute('data-a')) + String.fromCharCode(64) + atob(el.getAttribute('data-b')); }
@@ -1373,7 +1380,7 @@ document.querySelectorAll('.nb-card, .info-card, .type-card, .step, .res-card').
       var btn = form.querySelector('[type="submit"]');
       if (btn) btn.disabled = true;
       st.textContent = 'Sending...';
-      fetch('https://formsubmit.co/ajax/' + addr(form), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      fetch('https://clients.eyetoad.com/lead/send.php', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
         .then(function(r){ if (!r.ok) throw new Error('http'); return r.json(); })
         .then(function(d){
           if (d && String(d.success) === 'false') throw new Error('fs');
