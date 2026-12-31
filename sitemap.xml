@@ -1,11 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cabaretecondosforsale.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/"/>
+  </url>
+  <url>
+    <loc>https://cabaretecondosforsale.com/es/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/"/>
+  </url>
+  <url>
+    <loc>https://cabaretecondosforsale.com/blog/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://cabaretecondosforsale.com/es/blog/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/blog/"/>
   </url>
   <url>
     <loc>https://cabaretecondosforsale.com/cabarete-condo-rental-income/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/cabarete-condo-rental-income/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/ingresos-alquiler-apartamento-cabarete/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/ingresos-alquiler-apartamento-cabarete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/cabarete-condo-rental-income/"/>
+  </url>
+  <url>
+    <loc>https://cabaretecondosforsale.com/es/ingresos-alquiler-apartamento-cabarete/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/cabarete-condo-rental-income/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/ingresos-alquiler-apartamento-cabarete/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/ingresos-alquiler-apartamento-cabarete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/cabarete-condo-rental-income/"/>
+  </url>
+  <url>
+    <loc>https://cabaretecondosforsale.com/cabarete-condo-hoa-fees/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/cabarete-condo-hoa-fees/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/cuota-mantenimiento-apartamentos-cabarete/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/cuota-mantenimiento-apartamentos-cabarete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/cabarete-condo-hoa-fees/"/>
+  </url>
+  <url>
+    <loc>https://cabaretecondosforsale.com/es/cuota-mantenimiento-apartamentos-cabarete/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/cabarete-condo-hoa-fees/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/cuota-mantenimiento-apartamentos-cabarete/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/cuota-mantenimiento-apartamentos-cabarete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/cabarete-condo-hoa-fees/"/>
+  </url>
+  <url>
+    <loc>https://cabaretecondosforsale.com/cabarete-vs-punta-cana-condos/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/cabarete-vs-punta-cana-condos/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/cabarete-o-punta-cana-apartamentos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/cabarete-o-punta-cana-apartamentos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/cabarete-vs-punta-cana-condos/"/>
+  </url>
+  <url>
+    <loc>https://cabaretecondosforsale.com/es/cabarete-o-punta-cana-apartamentos/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cabaretecondosforsale.com/cabarete-vs-punta-cana-condos/"/>
+    <xhtml:link rel="alternate" hreflang="es-DO" href="https://cabaretecondosforsale.com/es/cabarete-o-punta-cana-apartamentos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cabaretecondosforsale.com/es/cabarete-o-punta-cana-apartamentos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cabaretecondosforsale.com/cabarete-vs-punta-cana-condos/"/>
   </url>
 </urlset>

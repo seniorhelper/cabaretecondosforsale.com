@@ -67,3 +67,12 @@ main .faq-static{max-width:none}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.heart{animation:none}}
 .calc table{min-width:0}
+
+/* 2027 */
+.calc select{width:100%;padding:11px 12px;border:1.5px solid #7d8f96;border-radius:8px;font-size:1rem;font-family:inherit;color:#1a2840;background:#fff}
+.top nav .langsw{text-decoration:underline}
+.cr{margin-top:14px}
+td small{color:#4a5f7f;line-height:1.4}
+main .btn{color:#fff;text-decoration:none}main .btn.alt{color:inherit}
+blockquote{margin:0}
+.gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin:18px 0}.gcard{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:14px;background:#fff;border:1px solid #cfdbe0;color:#1a2a36;text-decoration:none;text-align:left;transition:transform .2s,box-shadow .2s}.gcard:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(10,30,50,.14)}.gcard:focus-visible{outline:3px solid #0b6a6a;outline-offset:3px}.gcard strong{font-size:1.1rem;line-height:1.3}.gcard span{font-size:.95rem;line-height:1.5;color:#40535f}@media(prefers-reduced-motion:reduce){.gcard{transition:none}}
